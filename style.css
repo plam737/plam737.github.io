@@ -79,3 +79,12 @@ p {
     width: 100%;
 }
 
+.map-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.map-grid img {
+    width: 100%;
+}
