@@ -56,3 +56,38 @@ p {
     align-self: center;
 }
 
+#na-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+#na-grid img {
+    width: 100%;
+    object-fit: cover;
+    align-self: center;
+}
+
+#eu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+#eu-grid img {
+    width: 100%;
+    object-fit: cover;
+    align-self: center;
+}
+
+#asia-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+#asia-grid img {
+    width: 100%;
+    object-fit: cover;
+    align-self: center;
+}
